@@ -45,7 +45,7 @@
 
 ## Sem binário:
 ```bash
-go run main.go
+go run .
 ```
 
 ## Por binário:
