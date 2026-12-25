@@ -164,12 +164,6 @@ func tableProblem(classeSelecionada string) table.Model {
 	return menuP
 
 }
-func main() {
-	m := model{table: tableClass()}
-	if _, err := tea.NewProgram(m).Run(); err != nil {
-		fmt.Println("Erro ao iniciar o programa", err)
-	}
-}
 func instructionScreen(problemSelecionado string) string {
 
 	styleButton := lipgloss.NewStyle().
@@ -233,4 +227,10 @@ func tableResult(problemaSelecionado string) table.Model {
 	menuR.SetStyles(s)
 
 	return menuR
+}
+func main() {
+	m := model{table: tableClass()}
+	if _, err := tea.NewProgram(m).Run(); err != nil {
+		fmt.Println("Erro ao iniciar o programa", err)
+	}
 }
