@@ -102,7 +102,6 @@ func tableClass() table.Model {
 	}
 	rows := []table.Row{
 		{"🌐 Internet"},
-		{"🐢 Lentidão"},
 		{"🖨️ Impressora"},
 	}
 	menuC := table.New(
